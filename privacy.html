@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Politique de confidentialité — Atelier AI Stylist</title>
+  <style>
+    :root { --bg: #faf8f4; --card: #ffffff; --text: #1c1917; --muted: #57534e; --gold: #b8924a; --border: #e7e1d5; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); max-width: 760px; margin: 36px auto; padding: 0 20px 60px; line-height: 1.65; }
+    .eyebrow { color: var(--gold); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { font-size: 1.7rem; margin: 6px 0 4px; }
+    h2 { font-size: 1.15rem; margin-top: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin: 20px 0; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: #8c6b2d; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 30px 0; }
+  </style>
+</head>
+<body>
+  <div class="eyebrow">Atelier AI Stylist · com.atelierai.stylist</div>
+  <h1>Politique de confidentialité / Privacy Policy</h1>
+  <p class="muted">Dernière mise à jour / Last updated : Décembre 2026 · Contact : <a href="mailto:mabchour.mohamed@gmail.com">mabchour.mohamed@gmail.com</a></p>
+
+  <div class="card">
+    <h2>Version française</h2>
+    <p><strong>1. Principe local-first</strong><br />
+    Atelier AI Stylist est conçue pour fonctionner hors-ligne et sans compte. Votre garde-robe, vos analyses de colorimétrie et vos décisions d'achat (« Je le prends ? ») sont stockées localement sur votre appareil (base SQLite Room et préférences DataStore, protégées par le chiffrement système Android).</p>
+
+    <p><strong>2. Caméra et photos</strong><br />
+    La caméra (<code>CAMERA</code>) est utilisée uniquement à votre demande pour échantillonner la couleur d'un vêtement en local (CameraX). Les photos choisies via le sélecteur Android (<code>PickVisualMedia</code>) ou partagées vers l'application restent traitées localement sur l'appareil. <strong>Aucune photo n'est téléversée vers nos serveurs.</strong></p>
+
+    <p><strong>3. Compte Google et synchronisation cloud (optionnels)</strong><br />
+    Si vous choisissez de vous connecter avec Google pour sauvegarder votre profil, nous traitons via Firebase Authentication et Google Cloud Firestore : votre adresse e-mail, identifiant Google (UID), prénom affiché, saison de colorimétrie, points de fidélité et métadonnées textuelles des pièces (nom, catégorie, couleur hexadécimale, prix, nombre de ports). Vos photos ne sont jamais synchronisées.</p>
+
+    <p><strong>4. Mesure d'usage et publicité</strong><br />
+    Aucun traceur publicitaire, identifiant publicitaire ni SDK d'analytics tiers n'est intégré. Une journalisation strictement locale (opt-in, désactivée par défaut) peut être activée dans <em>Moi → Mesure locale d'usage</em> et ne transmet rien sur le réseau.</p>
+
+    <p><strong>5. IA cloud et achats</strong><br />
+    Dans la version 3.1.0, le moteur d'IA cloud payant est désactivé côté application tant que le contrôle de quota serveur n'est pas activé, et aucune facturation n'est active. Les conseils « Je le prends ? » sont calculés localement.</p>
+
+    <p><strong>6. Suppression des données et du compte</strong><br />
+    Consultez la procédure complète sur la page <a href="delete-account.html">Suppression de compte et de données</a>. Vous pouvez supprimer toutes vos données locales et votre compte cloud directement depuis l'onglet <em>Moi</em> de l'application, ou par demande à <a href="mailto:mabchour.mohamed@gmail.com">mabchour.mohamed@gmail.com</a> (traitement sous 30 jours maximum).</p>
+
+    <p><strong>7. Public</strong><br />
+    L'application ne cible pas les enfants de moins de 13 ans.</p>
+
+    <p><strong>8. Vos droits (RGPD / Loi 09-08 Maroc)</strong><br />
+    Vous disposez d'un droit d'accès, de rectification, de portabilité et de suppression de vos données en écrivant à <a href="mailto:mabchour.mohamed@gmail.com">mabchour.mohamed@gmail.com</a>.</p>
+  </div>
+
+  <div class="card" lang="en">
+    <h2>English Version</h2>
+    <p><strong>1. Local-first design</strong><br />
+    Atelier AI Stylist works offline without an account. Wardrobe records, colorimetry results, and "Should I buy it?" decisions are stored locally on your device (Room SQLite database and DataStore preferences, protected by Android system encryption).</p>
+
+    <p><strong>2. Camera and photos</strong><br />
+    Camera access (<code>CAMERA</code>) is used solely on demand for local garment color sampling (CameraX). Images selected through the zero-permission Android Photo Picker (<code>PickVisualMedia</code>) or shared to the app stay processed locally on-device. <strong>Photos are never uploaded to our servers.</strong></p>
+
+    <p><strong>3. Optional Google Sign-In &amp; Cloud Sync</strong><br />
+    If you voluntarily sign in with Google to back up your profile, Firebase Authentication and Google Cloud Firestore store only your email address, Google UID, display name, color season, loyalty points, and text wardrobe metadata (item name, category, hex color, price, wear count). Photos are never synced.</p>
+
+    <p><strong>4. Analytics &amp; Advertising</strong><br />
+    No advertising SDKs or third-party tracking are included. Optional local usage logging is disabled by default and never leaves the device.</p>
+
+    <p><strong>5. Account &amp; Data Deletion</strong><br />
+    You can delete all local data and permanently delete your cloud account and synced Firestore data directly in the app (<em>Me → Delete cloud account &amp; data</em>), via <a href="delete-account.html">Account Deletion instructions</a>, or by emailing <a href="mailto:mabchour.mohamed@gmail.com">mabchour.mohamed@gmail.com</a> (processed within 30 days).</p>
+  </div>
+
+  <p class="muted"><a href="index.html">← Retour / Back</a></p>
+</body>
+</html>
